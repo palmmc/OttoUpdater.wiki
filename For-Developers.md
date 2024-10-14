@@ -1,4 +1,3 @@
-# For Developers❗
 **OttoUpdater** relies on github links in the project manifest to find updates.
 
 For your plugin to be found by **OttoUpdater**, make sure you complete the following:
