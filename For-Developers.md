@@ -3,7 +3,7 @@
 For your plugin to be found by **OttoUpdater**, make sure you complete the following:
 - In your `pyproject.toml` file, add/implement the following with your plugin's repo:
 
-  ```
+  ```toml
   [project.urls]
   Homepage = "https://github.com/example/repo"
   ```
